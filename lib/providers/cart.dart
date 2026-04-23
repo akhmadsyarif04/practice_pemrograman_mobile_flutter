@@ -9,9 +9,9 @@ class Cart with ChangeNotifier {
   double get totalHarga {
     double total = 0;
     _items.forEach((key, cartItem) {
-      total += (cartItem.qty ?? 0) * (cartItem.price ?? 0) as double;
+      total += cartItem.qty * cartItem.price;
     });
-    return total.toDouble();
+    return total;
   }
 
   int get jumlah {
@@ -27,7 +27,7 @@ class Cart with ChangeNotifier {
             id: value.id,
             title: value.title,
             price: value.price,
-            qty: value.qty! + 1),
+            qty: value.qty + 1),
       );
     } else {
       // nambah product id baru

@@ -1,15 +1,13 @@
-import 'package:flutter/material.dart';
-
 class CartItem {
-  String? id;
-  String? title;
-  double? price;
-  int? qty;
+  final String id;
+  final String title;
+  final double price;
+  final int qty;
 
   CartItem({
-    @required this.id,
-    @required this.title,
-    @required this.price,
-    @required this.qty,
+    required this.id,
+    required this.title,
+    required this.price,
+    required this.qty,
   });
 }
